@@ -1,0 +1,68 @@
+#marquee {
+    color: blue;
+    background-color: aqua;
+}
+
+#h1 {
+    color: brown;
+    background-color: chartreuse;
+}
+
+.red {
+    color: rgb(255, 0, 0);
+
+
+}
+
+.blue {
+    color: blue;
+
+}
+
+.gren {
+    color: green;
+
+}
+
+.yloew {
+    color: gold;
+
+}
+
+.tt {
+    background-color: rgba(12, 84, 113, 0.582);
+}
+
+.r {
+    color: rgb(18, 103, 31);
+}
+
+.b {
+    color: blue;
+}
+
+.v {
+    color: brown;
+}
+
+.f {
+    color: darkorchid;
+}
+
+.g {
+    background-color: chocolate;
+}
+
+.o {
+    color: rgb(59, 1, 249);
+    background-color: rgb(0, 255, 13);
+}
+
+.rgf {
+    color: darkred;
+}
+
+#f90 {
+    color: rgb(140, 200, 233);
+    background-color: rgb(30, 74, 36);
+}
